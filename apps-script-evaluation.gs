@@ -26,7 +26,7 @@ const S_EVAL   = '중간평가';
 
 // 평가 기간 (YYYY-MM-DD). 비우면 기간 제한 없음
 const EVAL_START = '';
-const EVAL_END   = '';
+const EVAL_END   = '2026-09-02';   // 2026-09-03 마감 처리 — 오늘부터 로그인/제출 차단
 
 const EVAL_HEADERS = [
   'id','evaluatorClub','evaluatorName','evaluatorDept','evaluatorRole',
