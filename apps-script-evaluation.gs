@@ -1,5 +1,5 @@
 /**
- * 학습동아리 중간평가 (2026) - 백엔드
+ * 학습동아리 최종평가 (2026) - 백엔드
  *
  * [설치]
  * 1. Apps Script 편집기에서 파일 추가 → 이름: evaluation
@@ -13,7 +13,7 @@
  *
  * [필요한 시트]
  * - 구성원 (기존)  : 동아리명 | 이름 | 부서 | 비고
- * - 중간평가 (자동 생성)
+ * - 최종평가 (자동 생성) — 기존 '중간평가' 시트는 그대로 보존
  *
  * ※ 한 사람이 여러 동아리에 속한 경우 '구성원' 시트에 줄을 나눠 넣으면
  *   그 동아리들이 모두 평가 대상에서 자동 제외된다.
@@ -22,11 +22,11 @@
  */
 
 const S_MEMBER = '구성원';
-const S_EVAL   = '중간평가';
+const S_EVAL   = '최종평가';
 
 // 평가 기간 (YYYY-MM-DD). 비우면 기간 제한 없음
 const EVAL_START = '';
-const EVAL_END   = '2026-09-02';   // 2026-09-03 마감 처리 — 오늘부터 로그인/제출 차단
+const EVAL_END   = '';
 
 const EVAL_HEADERS = [
   'id','evaluatorClub','evaluatorName','evaluatorDept','evaluatorRole',

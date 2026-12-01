@@ -2,7 +2,7 @@
 <html lang="ko">
 <head>
 <meta charset="UTF-8">
-<title>학습동아리 중간평가 — 집계 (담당자용)</title>
+<title>학습동아리 최종평가 — 집계 (담당자용)</title>
 <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 <style>
 * { box-sizing: border-box; margin: 0; padding: 0; }
@@ -70,7 +70,7 @@ td.fin { font-weight: 700; font-size: 15px; color: #4b7a1e; }
 <body>
 <div class="wrap">
   <div class="head">
-    <h1>학습동아리 중간평가 — 집계</h1>
+    <h1>학습동아리 최종평가 — 집계</h1>
     <span class="tag">담당자 전용</span>
   </div>
   <div class="panel">
@@ -350,7 +350,7 @@ $('btn-csv').onclick = function() {
   var blob = new Blob(['﻿' + csv], { type: 'text/csv;charset=utf-8;' });
   var a = document.createElement('a');
   a.href = URL.createObjectURL(blob);
-  a.download = '학습동아리_중간평가_집계.csv';
+  a.download = '학습동아리_최종평가_집계.csv';
   a.click();
 };
 </script>
